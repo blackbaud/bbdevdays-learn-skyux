@@ -1,0 +1,257 @@
+[
+  {
+    "id": "96f4ec46-ec46-4c9b-bb55-76411f10d862",
+    "createdAt": "2023-10-01T09:08:19.603Z",
+    "updatedAt": "2023-10-05T09:08:19.603Z",
+    "name": "Badger",
+    "bio": "",
+    "gender": "Male",
+    "birthdate": "2023-07-05T09:08:19.603Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Badger",
+        "url": "https://blackbaud.github.io/bbdevdays-learn-skyux/images/Badger.png"
+      }
+    ]
+  },
+  {
+    "id": "984645d9-3525-416e-bcab-e0e51ce76ce2",
+    "createdAt": "2025-05-26T09:08:19.605Z",
+    "updatedAt": "2025-06-21T09:08:19.605Z",
+    "name": "Bailey",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2025-03-17T09:08:19.605Z",
+    "breed": "Mixed",
+    "needsAttention": true,
+    "images": [
+      {
+        "alt": "Bailey",
+        "url": "https://blackbaud.github.io/bbdevdays-learn-skyux/images/Bailey.png"
+      }
+    ]
+  },
+  {
+    "id": "482cb433-298c-4d31-8089-98205ed2a770",
+    "createdAt": "2025-03-29T09:08:19.605Z",
+    "updatedAt": "2025-06-11T09:08:19.605Z",
+    "name": "Bear",
+    "bio": "",
+    "gender": "Male",
+    "birthdate": "2025-03-11T09:08:19.605Z",
+    "breed": "Mixed",
+    "needsAttention": true,
+    "images": [
+      {
+        "alt": "Bear",
+        "url": "https://blackbaud.github.io/bbdevdays-learn-skyux/images/Bear.png"
+      }
+    ]
+  },
+  {
+    "id": "60ac933f-2325-4ccf-89e0-f48e8b880d6f",
+    "createdAt": "2024-12-03T09:08:19.605Z",
+    "updatedAt": "2025-01-17T09:08:19.605Z",
+    "name": "Bella",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2024-10-10T09:08:19.605Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Bella",
+        "url": "https://blackbaud.github.io/bbdevdays-learn-skyux/images/Bella.png"
+      }
+    ]
+  },
+  {
+    "id": "86a62662-f612-49e0-8b00-2ebb8b3be9c1",
+    "createdAt": "2025-11-11T09:08:19.605Z",
+    "updatedAt": "2026-02-04T09:08:19.605Z",
+    "name": "Buddy",
+    "bio": "",
+    "gender": "Male",
+    "birthdate": "2025-10-27T09:08:19.605Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Buddy",
+        "url": "https://blackbaud.github.io/bbdevdays-learn-skyux/images/Buddy.png"
+      }
+    ]
+  },
+  {
+    "id": "0ab02ec6-e8f8-4d55-ac87-d95183b5ee96",
+    "createdAt": "2026-02-14T09:08:19.605Z",
+    "updatedAt": "2026-03-11T09:08:19.605Z",
+    "name": "Charlie",
+    "bio": "",
+    "gender": "Male",
+    "birthdate": "2025-12-06T09:08:19.605Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Charlie",
+        "url": "https://blackbaud.github.io/bbdevdays-learn-skyux/images/Charlie.png"
+      }
+    ]
+  },
+  {
+    "id": "60f0af2f-1795-41d5-bc71-9868c3e2e10d",
+    "createdAt": "2023-07-25T09:08:19.605Z",
+    "updatedAt": "2023-09-03T09:08:19.605Z",
+    "name": "Daisy",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2023-05-27T09:08:19.605Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Daisy",
+        "url": "https://blackbaud.github.io/bbdevdays-learn-skyux/images/Daisy.png"
+      }
+    ]
+  },
+  {
+    "id": "a6bc8a7f-c2b7-4f51-866c-409581958b25",
+    "createdAt": "2025-04-17T09:08:19.605Z",
+    "updatedAt": "2025-06-04T09:08:19.605Z",
+    "name": "Duke",
+    "bio": "",
+    "gender": "Male",
+    "birthdate": "2025-03-01T09:08:19.605Z",
+    "breed": "Mixed",
+    "needsAttention": true,
+    "images": [
+      {
+        "alt": "Duke",
+        "url": "https://blackbaud.github.io/bbdevdays-learn-skyux/images/Duke.png"
+      }
+    ]
+  },
+  {
+    "id": "4497d86b-d25f-4ea9-8bd2-b64ba1c6879f",
+    "createdAt": "2025-02-25T09:08:19.605Z",
+    "updatedAt": "2025-03-24T09:08:19.605Z",
+    "name": "Lola",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2024-12-22T09:08:19.605Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Lola",
+        "url": "https://blackbaud.github.io/bbdevdays-learn-skyux/images/Lola.png"
+      }
+    ]
+  },
+  {
+    "id": "61510587-ee95-450e-be43-de274c4db726",
+    "createdAt": "2025-11-25T09:08:19.605Z",
+    "updatedAt": "2026-01-25T09:08:19.605Z",
+    "name": "Lucy",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2025-10-21T09:08:19.605Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Lucy",
+        "url": "https://blackbaud.github.io/bbdevdays-learn-skyux/images/Lucy.png"
+      }
+    ]
+  },
+  {
+    "id": "b4adabee-ed65-40dd-9426-3e17a377bd0c",
+    "createdAt": "2025-07-30T09:08:19.605Z",
+    "updatedAt": "2025-10-30T09:08:19.605Z",
+    "name": "Luna",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2025-07-23T09:08:19.605Z",
+    "breed": "Mixed",
+    "needsAttention": true,
+    "images": [
+      {
+        "alt": "Luna",
+        "url": "https://blackbaud.github.io/bbdevdays-learn-skyux/images/Luna.png"
+      }
+    ]
+  },
+  {
+    "id": "027fdd83-cabc-4fa1-9864-d25aa2cdd4a5",
+    "createdAt": "2023-04-18T09:08:19.605Z",
+    "updatedAt": "2023-07-04T09:08:19.605Z",
+    "name": "Maggie",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2023-03-28T09:08:19.605Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Maggie",
+        "url": "https://blackbaud.github.io/bbdevdays-learn-skyux/images/Maggie.png"
+      }
+    ]
+  },
+  {
+    "id": "ee148a63-b97b-46eb-b281-2ff30ab5c0f7",
+    "createdAt": "2023-10-07T09:08:19.605Z",
+    "updatedAt": "2023-10-31T09:08:19.605Z",
+    "name": "Max",
+    "bio": "",
+    "gender": "Male",
+    "birthdate": "2023-08-01T09:08:19.605Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Max",
+        "url": "https://blackbaud.github.io/bbdevdays-learn-skyux/images/Max.png"
+      }
+    ]
+  },
+  {
+    "id": "0ab452e5-a1af-4cf3-b296-52c31b915925",
+    "createdAt": "2024-05-25T09:08:19.605Z",
+    "updatedAt": "2024-08-18T09:08:19.605Z",
+    "name": "Molly",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2024-05-19T09:08:19.605Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Molly",
+        "url": "https://blackbaud.github.io/bbdevdays-learn-skyux/images/Molly.png"
+      }
+    ]
+  },
+  {
+    "id": "8c923d4b-cb73-4362-b6c3-d22532413d57",
+    "createdAt": "2025-03-28T09:08:19.605Z",
+    "updatedAt": "2025-06-12T09:08:19.605Z",
+    "name": "Sadie",
+    "bio": "",
+    "gender": "Female",
+    "birthdate": "2025-03-05T09:08:19.605Z",
+    "breed": "Mixed",
+    "needsAttention": false,
+    "images": [
+      {
+        "alt": "Sadie",
+        "url": "https://blackbaud.github.io/bbdevdays-learn-skyux/images/Sadie.png"
+      }
+    ]
+  }
+]
